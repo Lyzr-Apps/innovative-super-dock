@@ -3,9 +3,9 @@ import { NextRequest, NextResponse } from 'next/server'
 const LYZR_API_URL = 'https://agent-prod.studio.lyzr.ai/v3/inference/chat/'
 
 const AGENT_IDS = {
-  researcher: '69277637e758b644132e5294',
-  strategist: '69277673cebc7452a28fa75e',
-  builder: '692776fbcebc7452a28fa75f'
+  researcher: '692867ffe758b644132e8340',
+  strategist: '69286809cebc7452a28fd91d',
+  builder: '6928681fe758b644132e8344'
 }
 
 function generateSessionId(agentId: string): string {
